@@ -1,7 +1,7 @@
 const dishes = [
   {
     key: "khao-soi",
-    img: "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?q=80&w=1200&auto=format&fit=crop",
+    img: "./images/khao-soi.webp",
     price: "89 THB",
     spice: 2,
     tags: { zh: ["含麸质", "含椰奶"], en: ["Gluten", "Coconut"], th: ["มีกลูเตน", "มีกะทิ"] },
@@ -14,7 +14,7 @@ const dishes = [
   },
   {
     key: "pad-thai",
-    img: "https://images.unsplash.com/photo-1637806930600-37fa8892069d?q=80&w=1200&auto=format&fit=crop",
+    img: "./images/pad-thai.webp",
     price: "85 THB",
     spice: 1,
     tags: { zh: ["含虾", "含蛋"], en: ["Shrimp", "Egg"], th: ["มีกุ้ง", "มีไข่"] },
@@ -27,7 +27,7 @@ const dishes = [
   },
   {
     key: "green-curry",
-    img: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?q=80&w=1200&auto=format&fit=crop",
+    img: "./images/green-curry.webp",
     price: "85 THB",
     spice: 2,
     tags: { zh: ["含椰奶"], en: ["Coconut"], th: ["มีกะทิ"] },
@@ -40,7 +40,7 @@ const dishes = [
   },
   {
     key: "som-tam",
-    img: "https://images.unsplash.com/photo-1598514983318-2f64f8f4796c?q=80&w=1200&auto=format&fit=crop",
+    img: "./images/som-tam.webp",
     price: "60 THB",
     spice: 3,
     tags: { zh: ["花生", "可做素食"], en: ["Peanut", "Veg option"], th: ["มีถั่ว", "ทำมังสวิรัติได้"] },
@@ -53,7 +53,7 @@ const dishes = [
   },
   {
     key: "mango-sticky-rice",
-    img: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=1200&auto=format&fit=crop",
+    img: "./images/mango-sticky-rice.webp",
     price: "89 THB",
     spice: 0,
     tags: { zh: ["甜品", "含椰奶"], en: ["Dessert", "Coconut"], th: ["ของหวาน", "มีกะทิ"] },
@@ -66,7 +66,7 @@ const dishes = [
   },
   {
     key: "thai-tea",
-    img: "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?q=80&w=1200&auto=format&fit=crop",
+    img: "./images/thai-tea.webp",
     price: "45 THB",
     spice: 0,
     tags: { zh: ["含奶"], en: ["Dairy"], th: ["มีนม"] },
